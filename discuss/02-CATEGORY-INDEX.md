@@ -9,6 +9,12 @@ This is the book’s subject index. Use it when you know the topic but do not kn
 | Web and mobile UI | Navigation, dashboard, screens, responsive layout, native-app decision | 02 | 12, 13 |
 | UI behavior | Inbox, approvals, filters, command palette, status views, empty/error/loading states | 02 | 12 |
 | UI-first development | Mock data, mock adapters, screen acceptance, replacement by real APIs | 02, 13 | 05, 12 |
+| Backend modules and API contracts | Domain services, REST/OpenAPI, event envelope, errors, outbox, retries | 05 | 03, 04, 06, 12 |
+| Data ownership and schema | Central entities, project-local state, authority matrix, projections, retention | 04 | 03, 05, 09 |
+| Workflow lifecycle | Draft, validate, approve, publish, enable, run, retry, disable | 07 | 05, 09, 11 |
+| Approval policy | Routine/coordinated/high risk, exact action binding, audit and expiry | 09 | 05, 06, 07 |
+| Agent host adapters | CLI, MCP, webhooks, IDE extensions, manual fallback, capability matrix | 03, 06 | 05, 08 |
+| Knowledge retrieval | Source registration, freshness, permissions, evidence citations, indexing | 10 | 04, 08, 09 |
 | System architecture | Control plane, project plane, integration adapters, event flow, modular backend | 03 | 04, 05, 07 |
 | Central database | Global project registry, agent registry, approvals, integrations, event ledger | 04 | 03, 05, 09 |
 | Project databases | Project-owned management records, app data, local PM tools, sync boundaries | 04 | 03, 06 |
