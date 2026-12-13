@@ -192,3 +192,15 @@ A new feature or integration must identify:
 - Chapter 06 — LMADF
 - Chapter 12 — Integration map
 - Chapter 16 — Decisions and risks
+
+## 13.14 Current delivery checkpoint (12 December 2026)
+
+| Milestone | State |
+|---|---|
+| Blueprint book | Documented; review/merge pending |
+| Phase 1 UI | COMPLETED by builder report; NEEDS_VERIFICATION independently |
+| Source intake and UI acceptance | PENDING |
+| Phase 2 central backend | PENDING; not authorized by handoff |
+| Phase 3–8 | PENDING / future roadmap |
+
+Next gate: obtain exported source and QA evidence, inspect and reproduce checks, confirm Founder design acceptance, then authorize integration into the application workspace. Do not start Phase 2 merely because the builder reports completion. Use [Phase 1 handoff assessment](02a-phase-1-ui-handoff-review.md) for the detailed review checklist and Agent Dispatch.
