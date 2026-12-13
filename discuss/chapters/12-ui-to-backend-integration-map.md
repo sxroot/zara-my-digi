@@ -117,3 +117,41 @@ A UI section is integration-ready when:
 - Chapter 04 — Database
 - Chapter 05 — Backend and events
 - Chapter 11 — JSON configuration
+
+## 12.10 Reported frontend integration baseline (12 December 2026)
+
+**Provisional, based on the third-party handoff report, not inspected source.**
+
+| Route | Reported frontend service boundary |
+|---|---|
+| / | dashboardService.get/events |
+| /briefing | briefingService.get/regenerate |
+| /projects | projectService.list/create |
+| /projects/:projectId | projectService.get/update/tasks/phases/dependencies/agents/evidence/validationRuns/connectors/timeline; taskService; refreshConnector |
+| /agents | agentService.list |
+| /agents/:agentId | agentService.get/memberships/activity |
+| /manager | assignmentService.list/create/setLocalStatus; task/dependency/blocker/review data |
+| /inbox | messageService; roomService; handoffService; blockerService |
+| /approvals | approvalService.list |
+| /approvals/:approvalId | approvalService.get/decide |
+| /workflows | workflowService.list/create/setEnabled |
+| /workflows/:workflowId | workflowService.get/saveDraft/validate/dryRun/publish/listVersions/listRuns |
+| /integrations | integrationService.list/get/connect/disconnect/reauthorize |
+| /knowledge | knowledgeService.search/get/sources/types |
+| /settings | settingsService.get/update/runBackup; configService.exportJson/previewImport/applyImport/sampleSchema |
+| * | Not-found fallback |
+
+Reported source contracts: src/types.ts, src/services/*, src/data/fixtures/, store.ts and useDemoQuery. Service results use ApiResult<T> = { data, meta: { stale, source, updatedAt } }. Local demo mutation and refetch/version bus are reported. These are candidate client contracts, not approved HTTP endpoints or DB schema.
+
+### Backend adaptation rules
+
+- Inspect the actual exported code first. Preserve service boundaries where viable; do not promise zero component changes.
+- Reconcile client view models, lifecycle enums (including deferral), owner IDs, error formats, pagination, freshness and authorization with Chapter 04–06 and 09.
+- Keep project records authoritative at their approved source; central projections are not unconstrained writable copies.
+- Replace simulated mutations with authorized, audited APIs. Separate completion, independent verification, Founder approval and actual dispatch/execution.
+- Replace fixed briefing clock with real date/timezone queries. Reconcile UI event names against versioned event contracts.
+- Keep provider credentials server-side. Local roles and browser storage are not security controls.
+- Preserve mock adapter for offline testing; avoid loading real private data into demo fixtures.
+- Run contract and integration tests before marking live parity verified.
+
+See [Phase 1 handoff assessment](02a-phase-1-ui-handoff-review.md).
