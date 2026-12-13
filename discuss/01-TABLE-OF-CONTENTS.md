@@ -61,3 +61,7 @@ Start with chapters 01, 02, 03, 13, 14, and 16. The decision register identifies
 - [LMADF 2.0 skill](https://github.com/sxroot/agentxyz/blob/main/lmadf/SKILL.md)
 
 The framework is a governance reference. Zara My Digi is a separate private product that may implement compatible workflows and interfaces.
+
+## Delivery evidence and review records
+
+- [Chapter 02A — Phase 1 third-party UI handoff assessment](chapters/02a-phase-1-ui-handoff-review.md): reported implementation, contract review, limitations, verification gate and Agent Dispatch.
