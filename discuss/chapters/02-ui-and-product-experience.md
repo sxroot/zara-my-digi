@@ -171,3 +171,15 @@ The first full UI is acceptable when:
 - Chapter 07 — Automation and Workflow Studio
 - Chapter 12 — UI-to-backend integration map
 - Chapter 13 — UI-first delivery roadmap
+
+## 2.12 Phase 1 reported implementation (12 December 2026)
+
+**State: NEEDS_VERIFICATION.** The third-party builder reports a complete responsive web frontend with all eleven primary sections, fifteen explicit routes plus 404, a reusable design system, light/dark themes, local mock interactions, and a custom workflow canvas. Native packaging is not implemented.
+
+Reported implementation decisions (subject to source inspection and Founder review):
+- React/TypeScript/Vite/Tailwind; desktop sidebar and mobile bottom navigation with More sheet.
+- Semantic warm-paper/light and graphite/teal dark palette; green accent and original wordmark.
+- Typed service interfaces and local demo persistence, fixed demo clock, global offline/stale/error simulation, and Founder/Viewer demo roles.
+- Custom single-select workflow canvas rather than React Flow; no keyboard repositioning, zoom/pan or undo stack.
+
+The full reported route inventory and integration boundary are recorded in [Chapter 12](12-ui-to-backend-integration-map.md). See the [Phase 1 handoff assessment](02a-phase-1-ui-handoff-review.md) for limitations and independent acceptance gate. No source, screenshots or runtime have been independently reviewed yet.
