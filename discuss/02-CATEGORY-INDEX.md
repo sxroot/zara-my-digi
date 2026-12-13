@@ -59,3 +59,10 @@ Every new chapter must:
 ## Source-of-truth rule
 
 The blueprint describes intended product behavior. The approved architecture decision records describe chosen technical direction. The implementation repository, migrations, tests, and runtime evidence describe what has actually been built. Never treat a proposed chapter as proof that a feature already exists.
+
+## Phase 1 handoff navigation
+
+- [Chapter 02A — Report-based UI review](chapters/02a-phase-1-ui-handoff-review.md): implementation claims, evidence gaps, acceptance checks and Agent Dispatch.
+- [Chapter 02, section 2.12](chapters/02-ui-and-product-experience.md#212-phase-1-reported-implementation-12-december-2026): reported UI decisions.
+- [Chapter 12, section 12.10](chapters/12-ui-to-backend-integration-map.md#1210-reported-frontend-integration-baseline-12-december-2026): provisional route/service mapping.
+- [Chapter 13, section 13.14](chapters/13-ui-first-delivery-roadmap.md#1314-current-delivery-checkpoint-12-december-2026): current milestone status.
